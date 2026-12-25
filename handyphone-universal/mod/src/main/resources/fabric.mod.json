@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "universalphone",
+  "version": "${version}",
+  "name": "Universal Phone",
+  "description": "An original client-side phone prototype with independent messaging.",
+  "environment": "client",
+  "license": "MIT",
+  "entrypoints": {
+    "client": [
+      "dev.universalphone.UniversalPhoneClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
